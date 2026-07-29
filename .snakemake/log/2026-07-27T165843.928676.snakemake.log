@@ -1,0 +1,39 @@
+Building DAG of jobs...
+Using shell: /usr/bin/bash
+Provided cores: 2
+Rules claiming more threads will be scaled down.
+Job stats:
+job               count
+--------------  -------
+all                   1
+raven_assembly        1
+total                 2
+
+Select jobs to execute...
+
+[Mon Jul 27 16:58:44 2026]
+rule raven_assembly:
+    input: data/unknown_isolate_filtered.fastq.gz
+    output: results/assembly/unknown_isolate/assembly.fasta
+    log: logs/unknown_isolate_raven.log
+    jobid: 4
+    reason: Missing output files: results/assembly/unknown_isolate/assembly.fasta
+    wildcards: sample=unknown_isolate
+    resources: tmpdir=/tmp
+
+[Mon Jul 27 17:00:42 2026]
+Finished job 4.
+1 of 2 steps (50%) done
+Select jobs to execute...
+
+[Mon Jul 27 17:00:42 2026]
+localrule all:
+    input: results/qc/unknown_isolate_NanoPlot-report.html, results/qc/unknown_isolate_NanoStats.txt, results/metrics/unknown_isolate_read_metrics.csv, results/visualization/unknown_isolate_GCp_Histogram.png, results/assembly/unknown_isolate/assembly.fasta
+    jobid: 0
+    reason: Input files updated by another job: results/assembly/unknown_isolate/assembly.fasta
+    resources: tmpdir=/tmp
+
+[Mon Jul 27 17:00:42 2026]
+Finished job 0.
+2 of 2 steps (100%) done
+Complete log: .snakemake/log/2026-07-27T165843.928676.snakemake.log

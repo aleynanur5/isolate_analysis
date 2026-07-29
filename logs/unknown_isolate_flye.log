@@ -1,0 +1,24 @@
+[2026-07-27 16:57:45] INFO: Starting Flye 2.9.6-b1802
+[2026-07-27 16:57:45] INFO: >>>STAGE: configure
+[2026-07-27 16:57:45] INFO: Configuring run
+[2026-07-27 16:57:47] INFO: Total read length: 80024114
+[2026-07-27 16:57:47] INFO: Input genome size: 5000000
+[2026-07-27 16:57:47] INFO: Estimated coverage: 16
+[2026-07-27 16:57:47] INFO: Reads N50/N90: 46655 / 34272
+[2026-07-27 16:57:47] INFO: Selected minimum overlap: 5000
+[2026-07-27 16:57:47] INFO: >>>STAGE: assembly
+[2026-07-27 16:57:47] INFO: Assembling disjointigs
+[2026-07-27 16:57:47] INFO: Reading sequences
+[2026-07-27 16:57:48] ERROR: Caught unhandled exception: std::bad_alloc
+[2026-07-27 16:57:48] ERROR: 	flye-modules(+0x3bf6d) [0x59799cc48f6d]
+[2026-07-27 16:57:48] ERROR: 	/home/lenova/miniconda3/envs/longread_env/bin/../lib/libstdc++.so.6(+0xc0ffa) [0x79bab26c0ffa]
+[2026-07-27 16:57:48] ERROR: 	/home/lenova/miniconda3/envs/longread_env/bin/../lib/libstdc++.so.6(_ZSt10unexpectedv+0) [0x79bab26ae62e]
+[2026-07-27 16:57:48] ERROR: 	/home/lenova/miniconda3/envs/longread_env/bin/../lib/libstdc++.so.6(+0xc1297) [0x79bab26c1297]
+[2026-07-27 16:57:48] ERROR: 	/home/lenova/miniconda3/envs/longread_env/bin/../lib/libstdc++.so.6(+0xae6a2) [0x79bab26ae6a2]
+[2026-07-27 16:57:48] ERROR: 	flye-modules(+0x74952) [0x59799cc81952]
+[2026-07-27 16:57:48] ERROR: 	flye-modules(+0x47778) [0x59799cc54778]
+[2026-07-27 16:57:48] ERROR: 	flye-modules(+0x194da) [0x59799cc264da]
+[2026-07-27 16:57:48] ERROR: 	/lib/x86_64-linux-gnu/libc.so.6(+0x2a1ca) [0x79bab222a1ca]
+[2026-07-27 16:57:48] ERROR: 	/lib/x86_64-linux-gnu/libc.so.6(__libc_start_main+0x8b) [0x79bab222a28b]
+[2026-07-27 16:57:48] ERROR: Command '['flye-modules', 'assemble', '--reads', '/home/lenova/isolate_analysis/data/unknown_isolate_filtered.fastq.gz', '--out-asm', '/home/lenova/isolate_analysis/results/assembly/unknown_isolate/00-assembly/draft_assembly.fasta', '--config', '/home/lenova/miniconda3/envs/longread_env/lib/python3.10/site-packages/flye/config/bin_cfg/asm_raw_reads.cfg', '--log', '/home/lenova/isolate_analysis/results/assembly/unknown_isolate/flye.log', '--threads', '2', '--genome-size', '5000000', '--min-ovlp', '5000']' died with <Signals.SIGABRT: 6>.
+[2026-07-27 16:57:48] ERROR: Pipeline aborted

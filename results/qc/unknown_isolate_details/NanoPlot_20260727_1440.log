@@ -1,0 +1,335 @@
+2026-07-27 14:40:06,328 NanoPlot 1.46.2 started with arguments Namespace(threads=2, verbose=False, store=False, raw=False, huge=False, outdir='results/qc/unknown_isolate_details', no_static=False, prefix='', tsv_stats=False, only_report=False, info_in_report=False, maxlength=None, minlength=None, drop_outliers=False, downsample=None, loglength=False, percentqual=False, alength=False, minqual=None, runtime_until=None, readtype='1D', barcoded=False, no_supplementary=False, color='#4CB391', colormap='Greens', format=['png'], plots=['kde', 'dot'], legacy=None, listcolors=False, listcolormaps=False, no_N50=False, N50=False, title=None, font_scale=1, dpi=300, hide_stats=False, fastq=['data/unknown_isolate.fastq.gz'], fasta=None, fastq_rich=None, fastq_minimal=None, summary=None, bam=None, ubam=None, cram=None, pickle=None, feather=None, path='results/qc/unknown_isolate_details/')
+2026-07-27 14:40:06,328 Python version is: 3.10.20 | packaged by conda-forge | (main, Mar  5 2026, 16:42:22) [GCC 14.3.0]
+2026-07-27 14:40:06,357 Nanoget: Starting to collect statistics from plain fastq file.
+2026-07-27 14:40:06,359 Nanoget: Decompressing gzipped fastq data/unknown_isolate.fastq.gz
+2026-07-27 14:40:55,395 Reduced DataFrame memory usage from 3.971893310546875Mb to 3.971893310546875Mb
+2026-07-27 14:40:55,459 Nanoget: Gathered all metrics of 260294 reads
+2026-07-27 14:40:55,645 Calculated statistics
+2026-07-27 14:40:55,646 Using sequenced read lengths for plotting.
+2026-07-27 14:40:55,655 Removed 147 artefactual reads with very short length and very high quality.
+2026-07-27 14:40:55,844 Calculated statistics
+2026-07-27 14:40:55,857 NanoPlot:  Valid color #4CB391.
+2026-07-27 14:40:55,857 NanoPlot:  Valid colormap Greens.
+2026-07-27 14:40:55,860 NanoPlot:  Creating length plots for Read length.
+2026-07-27 14:40:55,860 NanoPlot:  Using 260147 reads maximum of 210485bp.
+2026-07-27 14:40:56,097 Chromium init'ed with kwargs {}
+2026-07-27 14:40:56,097 Found chromium path: /home/lenova/miniconda3/envs/longread_env/lib/python3.10/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+2026-07-27 14:40:56,098 Temp directory created: /tmp/tmphll8xdlr.
+2026-07-27 14:40:56,099 Opening browser.
+2026-07-27 14:40:56,102 Temp directory created: /tmp/tmpksw1449l.
+2026-07-27 14:40:56,210 Temporary directory at: /tmp/tmpksw1449l
+2026-07-27 14:40:56,263 Closing browser.
+2026-07-27 14:40:56,281 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:56,281 shutil.rmtree worked.
+2026-07-27 14:40:56,282 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:56,282 shutil.rmtree worked.
+2026-07-27 14:40:56,282 Cancelling tasks.
+2026-07-27 14:40:56,282 Exiting Kaleido/Choreo
+2026-07-27 14:40:56,282 DPI helper failed for results/qc/unknown_isolate_details/WeightedHistogramReadlength.png: It seems like you are running a slim version of your operating system and are missing some common dependencies. The following command should install the required dependencies on most systems:
+
+$ sudo apt update && sudo apt-get install libnss3 libatk-bridge2.0-0 libcups2 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libxkbcommon0 libpango-1.0-0 libcairo2 libasound2
+
+If you have already run the above command and are still seeing this error, or the above command fails, consult the Kaleido documentation for operating system to install chromium dependencies.
+
+For support, run the command `choreo_diagnose` and create an issue with its output.; falling back to explicit px size
+2026-07-27 14:40:56,286 Chromium init'ed with kwargs {}
+2026-07-27 14:40:56,286 Found chromium path: /home/lenova/miniconda3/envs/longread_env/lib/python3.10/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+2026-07-27 14:40:56,287 Temp directory created: /tmp/tmpsnjazcld.
+2026-07-27 14:40:56,288 Opening browser.
+2026-07-27 14:40:56,291 Temp directory created: /tmp/tmpeflz34m1.
+2026-07-27 14:40:56,307 Temporary directory at: /tmp/tmpeflz34m1
+2026-07-27 14:40:56,356 Closing browser.
+2026-07-27 14:40:56,368 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:56,368 shutil.rmtree worked.
+2026-07-27 14:40:56,369 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:56,369 shutil.rmtree worked.
+2026-07-27 14:40:56,369 Cancelling tasks.
+2026-07-27 14:40:56,369 Exiting Kaleido/Choreo
+2026-07-27 14:40:56,370 No static plots are saved due to an export problem:
+2026-07-27 14:40:56,370 It seems like you are running a slim version of your operating system and are missing some common dependencies. The following command should install the required dependencies on most systems:
+
+$ sudo apt update && sudo apt-get install libnss3 libatk-bridge2.0-0 libcups2 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libxkbcommon0 libpango-1.0-0 libcairo2 libasound2
+
+If you have already run the above command and are still seeing this error, or the above command fails, consult the Kaleido documentation for operating system to install chromium dependencies.
+
+For support, run the command `choreo_diagnose` and create an issue with its output.
+2026-07-27 14:40:56,421 Chromium init'ed with kwargs {}
+2026-07-27 14:40:56,421 Found chromium path: /home/lenova/miniconda3/envs/longread_env/lib/python3.10/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+2026-07-27 14:40:56,422 Temp directory created: /tmp/tmpvzs784po.
+2026-07-27 14:40:56,423 Opening browser.
+2026-07-27 14:40:56,425 Temp directory created: /tmp/tmpskuewhjd.
+2026-07-27 14:40:56,444 Temporary directory at: /tmp/tmpskuewhjd
+2026-07-27 14:40:56,492 Closing browser.
+2026-07-27 14:40:56,510 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:56,510 shutil.rmtree worked.
+2026-07-27 14:40:56,511 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:56,511 shutil.rmtree worked.
+2026-07-27 14:40:56,511 Cancelling tasks.
+2026-07-27 14:40:56,511 Exiting Kaleido/Choreo
+2026-07-27 14:40:56,512 DPI helper failed for results/qc/unknown_isolate_details/WeightedLogTransformed_HistogramReadlength.png: It seems like you are running a slim version of your operating system and are missing some common dependencies. The following command should install the required dependencies on most systems:
+
+$ sudo apt update && sudo apt-get install libnss3 libatk-bridge2.0-0 libcups2 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libxkbcommon0 libpango-1.0-0 libcairo2 libasound2
+
+If you have already run the above command and are still seeing this error, or the above command fails, consult the Kaleido documentation for operating system to install chromium dependencies.
+
+For support, run the command `choreo_diagnose` and create an issue with its output.; falling back to explicit px size
+2026-07-27 14:40:56,516 Chromium init'ed with kwargs {}
+2026-07-27 14:40:56,516 Found chromium path: /home/lenova/miniconda3/envs/longread_env/lib/python3.10/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+2026-07-27 14:40:56,518 Temp directory created: /tmp/tmp8sgvckgm.
+2026-07-27 14:40:56,518 Opening browser.
+2026-07-27 14:40:56,520 Temp directory created: /tmp/tmp9ex9z0zy.
+2026-07-27 14:40:56,536 Temporary directory at: /tmp/tmp9ex9z0zy
+2026-07-27 14:40:56,539 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:56,539 shutil.rmtree worked.
+2026-07-27 14:40:56,539 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:56,539 shutil.rmtree worked.
+2026-07-27 14:40:56,539 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:56,539 shutil.rmtree worked.
+2026-07-27 14:40:56,597 Closing browser.
+2026-07-27 14:40:56,608 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:56,608 shutil.rmtree worked.
+2026-07-27 14:40:56,609 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:56,609 shutil.rmtree worked.
+2026-07-27 14:40:56,609 Cancelling tasks.
+2026-07-27 14:40:56,609 Exiting Kaleido/Choreo
+2026-07-27 14:40:56,609 No static plots are saved due to an export problem:
+2026-07-27 14:40:56,610 It seems like you are running a slim version of your operating system and are missing some common dependencies. The following command should install the required dependencies on most systems:
+
+$ sudo apt update && sudo apt-get install libnss3 libatk-bridge2.0-0 libcups2 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libxkbcommon0 libpango-1.0-0 libcairo2 libasound2
+
+If you have already run the above command and are still seeing this error, or the above command fails, consult the Kaleido documentation for operating system to install chromium dependencies.
+
+For support, run the command `choreo_diagnose` and create an issue with its output.
+2026-07-27 14:40:56,647 Chromium init'ed with kwargs {}
+2026-07-27 14:40:56,647 Found chromium path: /home/lenova/miniconda3/envs/longread_env/lib/python3.10/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+2026-07-27 14:40:56,648 Temp directory created: /tmp/tmpyer0ucro.
+2026-07-27 14:40:56,649 Opening browser.
+2026-07-27 14:40:56,662 Temp directory created: /tmp/tmpkhrccknj.
+2026-07-27 14:40:56,679 Temporary directory at: /tmp/tmpkhrccknj
+2026-07-27 14:40:56,740 Closing browser.
+2026-07-27 14:40:56,752 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:56,752 shutil.rmtree worked.
+2026-07-27 14:40:56,753 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:56,753 shutil.rmtree worked.
+2026-07-27 14:40:56,753 Cancelling tasks.
+2026-07-27 14:40:56,753 Exiting Kaleido/Choreo
+2026-07-27 14:40:56,754 DPI helper failed for results/qc/unknown_isolate_details/Non_weightedHistogramReadlength.png: It seems like you are running a slim version of your operating system and are missing some common dependencies. The following command should install the required dependencies on most systems:
+
+$ sudo apt update && sudo apt-get install libnss3 libatk-bridge2.0-0 libcups2 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libxkbcommon0 libpango-1.0-0 libcairo2 libasound2
+
+If you have already run the above command and are still seeing this error, or the above command fails, consult the Kaleido documentation for operating system to install chromium dependencies.
+
+For support, run the command `choreo_diagnose` and create an issue with its output.; falling back to explicit px size
+2026-07-27 14:40:56,756 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:56,756 shutil.rmtree worked.
+2026-07-27 14:40:56,759 Chromium init'ed with kwargs {}
+2026-07-27 14:40:56,759 Found chromium path: /home/lenova/miniconda3/envs/longread_env/lib/python3.10/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+2026-07-27 14:40:56,760 Temp directory created: /tmp/tmp4vhte_4a.
+2026-07-27 14:40:56,761 Opening browser.
+2026-07-27 14:40:56,763 Temp directory created: /tmp/tmpzzjb5qwi.
+2026-07-27 14:40:56,779 Temporary directory at: /tmp/tmpzzjb5qwi
+2026-07-27 14:40:56,840 Closing browser.
+2026-07-27 14:40:56,852 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:56,852 shutil.rmtree worked.
+2026-07-27 14:40:56,853 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:56,853 shutil.rmtree worked.
+2026-07-27 14:40:56,853 Cancelling tasks.
+2026-07-27 14:40:56,853 Exiting Kaleido/Choreo
+2026-07-27 14:40:56,853 No static plots are saved due to an export problem:
+2026-07-27 14:40:56,853 It seems like you are running a slim version of your operating system and are missing some common dependencies. The following command should install the required dependencies on most systems:
+
+$ sudo apt update && sudo apt-get install libnss3 libatk-bridge2.0-0 libcups2 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libxkbcommon0 libpango-1.0-0 libcairo2 libasound2
+
+If you have already run the above command and are still seeing this error, or the above command fails, consult the Kaleido documentation for operating system to install chromium dependencies.
+
+For support, run the command `choreo_diagnose` and create an issue with its output.
+2026-07-27 14:40:56,869 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:56,869 shutil.rmtree worked.
+2026-07-27 14:40:56,894 Chromium init'ed with kwargs {}
+2026-07-27 14:40:56,894 Found chromium path: /home/lenova/miniconda3/envs/longread_env/lib/python3.10/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+2026-07-27 14:40:56,896 Temp directory created: /tmp/tmp0eqtp6l9.
+2026-07-27 14:40:56,896 Opening browser.
+2026-07-27 14:40:56,897 Temp directory created: /tmp/tmp02u11iz0.
+2026-07-27 14:40:56,914 Temporary directory at: /tmp/tmp02u11iz0
+2026-07-27 14:40:56,974 Closing browser.
+2026-07-27 14:40:56,988 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:56,988 shutil.rmtree worked.
+2026-07-27 14:40:56,989 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:56,989 shutil.rmtree worked.
+2026-07-27 14:40:56,989 Cancelling tasks.
+2026-07-27 14:40:56,989 Exiting Kaleido/Choreo
+2026-07-27 14:40:56,990 DPI helper failed for results/qc/unknown_isolate_details/Non_weightedLogTransformed_HistogramReadlength.png: It seems like you are running a slim version of your operating system and are missing some common dependencies. The following command should install the required dependencies on most systems:
+
+$ sudo apt update && sudo apt-get install libnss3 libatk-bridge2.0-0 libcups2 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libxkbcommon0 libpango-1.0-0 libcairo2 libasound2
+
+If you have already run the above command and are still seeing this error, or the above command fails, consult the Kaleido documentation for operating system to install chromium dependencies.
+
+For support, run the command `choreo_diagnose` and create an issue with its output.; falling back to explicit px size
+2026-07-27 14:40:56,994 Chromium init'ed with kwargs {}
+2026-07-27 14:40:56,994 Found chromium path: /home/lenova/miniconda3/envs/longread_env/lib/python3.10/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+2026-07-27 14:40:56,995 Temp directory created: /tmp/tmp89t4d9q_.
+2026-07-27 14:40:56,996 Opening browser.
+2026-07-27 14:40:56,998 Temp directory created: /tmp/tmpgsub6mok.
+2026-07-27 14:40:57,017 Temporary directory at: /tmp/tmpgsub6mok
+2026-07-27 14:40:57,084 Closing browser.
+2026-07-27 14:40:57,096 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:57,096 shutil.rmtree worked.
+2026-07-27 14:40:57,097 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:57,097 shutil.rmtree worked.
+2026-07-27 14:40:57,097 Cancelling tasks.
+2026-07-27 14:40:57,097 Exiting Kaleido/Choreo
+2026-07-27 14:40:57,098 No static plots are saved due to an export problem:
+2026-07-27 14:40:57,098 It seems like you are running a slim version of your operating system and are missing some common dependencies. The following command should install the required dependencies on most systems:
+
+$ sudo apt update && sudo apt-get install libnss3 libatk-bridge2.0-0 libcups2 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libxkbcommon0 libpango-1.0-0 libcairo2 libasound2
+
+If you have already run the above command and are still seeing this error, or the above command fails, consult the Kaleido documentation for operating system to install chromium dependencies.
+
+For support, run the command `choreo_diagnose` and create an issue with its output.
+2026-07-27 14:40:57,098 NanoPlot: Creating yield by minimal length plot for Read length.
+2026-07-27 14:40:57,181 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:57,181 shutil.rmtree worked.
+2026-07-27 14:40:57,181 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:57,181 shutil.rmtree worked.
+2026-07-27 14:40:57,408 Chromium init'ed with kwargs {}
+2026-07-27 14:40:57,409 Found chromium path: /home/lenova/miniconda3/envs/longread_env/lib/python3.10/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+2026-07-27 14:40:57,410 Temp directory created: /tmp/tmpv_pk4jdo.
+2026-07-27 14:40:57,410 Opening browser.
+2026-07-27 14:40:57,412 Temp directory created: /tmp/tmp3jdctp8_.
+2026-07-27 14:40:57,430 Temporary directory at: /tmp/tmp3jdctp8_
+2026-07-27 14:40:57,495 Closing browser.
+2026-07-27 14:40:57,508 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:57,508 shutil.rmtree worked.
+2026-07-27 14:40:57,509 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:57,509 shutil.rmtree worked.
+2026-07-27 14:40:57,509 Cancelling tasks.
+2026-07-27 14:40:57,509 Exiting Kaleido/Choreo
+2026-07-27 14:40:57,509 DPI helper failed for results/qc/unknown_isolate_details/Yield_By_Length.png: It seems like you are running a slim version of your operating system and are missing some common dependencies. The following command should install the required dependencies on most systems:
+
+$ sudo apt update && sudo apt-get install libnss3 libatk-bridge2.0-0 libcups2 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libxkbcommon0 libpango-1.0-0 libcairo2 libasound2
+
+If you have already run the above command and are still seeing this error, or the above command fails, consult the Kaleido documentation for operating system to install chromium dependencies.
+
+For support, run the command `choreo_diagnose` and create an issue with its output.; falling back to explicit px size
+2026-07-27 14:40:57,514 Chromium init'ed with kwargs {}
+2026-07-27 14:40:57,514 Found chromium path: /home/lenova/miniconda3/envs/longread_env/lib/python3.10/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+2026-07-27 14:40:57,515 Temp directory created: /tmp/tmpwo9sos1k.
+2026-07-27 14:40:57,516 Opening browser.
+2026-07-27 14:40:57,518 Temp directory created: /tmp/tmp7bp5j59f.
+2026-07-27 14:40:57,537 Temporary directory at: /tmp/tmp7bp5j59f
+2026-07-27 14:40:57,596 Closing browser.
+2026-07-27 14:40:57,613 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:57,613 shutil.rmtree worked.
+2026-07-27 14:40:57,614 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:57,614 shutil.rmtree worked.
+2026-07-27 14:40:57,614 Cancelling tasks.
+2026-07-27 14:40:57,614 Exiting Kaleido/Choreo
+2026-07-27 14:40:57,615 No static plots are saved due to an export problem:
+2026-07-27 14:40:57,615 It seems like you are running a slim version of your operating system and are missing some common dependencies. The following command should install the required dependencies on most systems:
+
+$ sudo apt update && sudo apt-get install libnss3 libatk-bridge2.0-0 libcups2 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libxkbcommon0 libpango-1.0-0 libcairo2 libasound2
+
+If you have already run the above command and are still seeing this error, or the above command fails, consult the Kaleido documentation for operating system to install chromium dependencies.
+
+For support, run the command `choreo_diagnose` and create an issue with its output.
+2026-07-27 14:40:57,615 Created length plots
+2026-07-27 14:40:57,618 NanoPlot: Creating Read lengths vs Average read quality plots using 260147 reads.
+2026-07-27 14:40:57,736 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:57,736 shutil.rmtree worked.
+2026-07-27 14:40:57,736 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:57,736 shutil.rmtree worked.
+2026-07-27 14:40:57,763 Chromium init'ed with kwargs {}
+2026-07-27 14:40:57,763 Found chromium path: /home/lenova/miniconda3/envs/longread_env/lib/python3.10/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+2026-07-27 14:40:57,764 Temp directory created: /tmp/tmpo3kl2ifj.
+2026-07-27 14:40:57,764 Opening browser.
+2026-07-27 14:40:57,766 Temp directory created: /tmp/tmpwd6amq7q.
+2026-07-27 14:40:57,786 Temporary directory at: /tmp/tmpwd6amq7q
+2026-07-27 14:40:57,849 Closing browser.
+2026-07-27 14:40:57,868 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:57,868 shutil.rmtree worked.
+2026-07-27 14:40:57,869 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:57,869 shutil.rmtree worked.
+2026-07-27 14:40:57,869 Cancelling tasks.
+2026-07-27 14:40:57,869 Exiting Kaleido/Choreo
+2026-07-27 14:40:57,870 DPI helper failed for results/qc/unknown_isolate_details/LengthvsQualityScatterPlot_dot.png: It seems like you are running a slim version of your operating system and are missing some common dependencies. The following command should install the required dependencies on most systems:
+
+$ sudo apt update && sudo apt-get install libnss3 libatk-bridge2.0-0 libcups2 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libxkbcommon0 libpango-1.0-0 libcairo2 libasound2
+
+If you have already run the above command and are still seeing this error, or the above command fails, consult the Kaleido documentation for operating system to install chromium dependencies.
+
+For support, run the command `choreo_diagnose` and create an issue with its output.; falling back to explicit px size
+2026-07-27 14:40:57,875 Chromium init'ed with kwargs {}
+2026-07-27 14:40:57,875 Found chromium path: /home/lenova/miniconda3/envs/longread_env/lib/python3.10/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+2026-07-27 14:40:57,876 Temp directory created: /tmp/tmpaj_o27i0.
+2026-07-27 14:40:57,877 Opening browser.
+2026-07-27 14:40:57,878 Temp directory created: /tmp/tmphencx3jr.
+2026-07-27 14:40:57,897 Temporary directory at: /tmp/tmphencx3jr
+2026-07-27 14:40:57,951 Closing browser.
+2026-07-27 14:40:57,960 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:57,960 shutil.rmtree worked.
+2026-07-27 14:40:57,961 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:57,961 shutil.rmtree worked.
+2026-07-27 14:40:57,961 Cancelling tasks.
+2026-07-27 14:40:57,961 Exiting Kaleido/Choreo
+2026-07-27 14:40:57,962 No static plots are saved due to an export problem:
+2026-07-27 14:40:57,962 It seems like you are running a slim version of your operating system and are missing some common dependencies. The following command should install the required dependencies on most systems:
+
+$ sudo apt update && sudo apt-get install libnss3 libatk-bridge2.0-0 libcups2 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libxkbcommon0 libpango-1.0-0 libcairo2 libasound2
+
+If you have already run the above command and are still seeing this error, or the above command fails, consult the Kaleido documentation for operating system to install chromium dependencies.
+
+For support, run the command `choreo_diagnose` and create an issue with its output.
+2026-07-27 14:40:58,007 Chromium init'ed with kwargs {}
+2026-07-27 14:40:58,007 Found chromium path: /home/lenova/miniconda3/envs/longread_env/lib/python3.10/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+2026-07-27 14:40:58,009 Temp directory created: /tmp/tmp955tikvc.
+2026-07-27 14:40:58,009 Opening browser.
+2026-07-27 14:40:58,011 Temp directory created: /tmp/tmp16js2xha.
+2026-07-27 14:40:58,032 Temporary directory at: /tmp/tmp16js2xha
+2026-07-27 14:40:58,086 Closing browser.
+2026-07-27 14:40:58,105 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:58,105 shutil.rmtree worked.
+2026-07-27 14:40:58,106 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:58,106 shutil.rmtree worked.
+2026-07-27 14:40:58,106 Cancelling tasks.
+2026-07-27 14:40:58,106 Exiting Kaleido/Choreo
+2026-07-27 14:40:58,107 DPI helper failed for results/qc/unknown_isolate_details/LengthvsQualityScatterPlot_kde.png: It seems like you are running a slim version of your operating system and are missing some common dependencies. The following command should install the required dependencies on most systems:
+
+$ sudo apt update && sudo apt-get install libnss3 libatk-bridge2.0-0 libcups2 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libxkbcommon0 libpango-1.0-0 libcairo2 libasound2
+
+If you have already run the above command and are still seeing this error, or the above command fails, consult the Kaleido documentation for operating system to install chromium dependencies.
+
+For support, run the command `choreo_diagnose` and create an issue with its output.; falling back to explicit px size
+2026-07-27 14:40:58,113 Chromium init'ed with kwargs {}
+2026-07-27 14:40:58,114 Found chromium path: /home/lenova/miniconda3/envs/longread_env/lib/python3.10/site-packages/choreographer/cli/browser_exe/chrome-linux64/chrome
+2026-07-27 14:40:58,115 Temp directory created: /tmp/tmprxjebp07.
+2026-07-27 14:40:58,116 Opening browser.
+2026-07-27 14:40:58,118 Temp directory created: /tmp/tmp77b9xbfs.
+2026-07-27 14:40:58,137 Temporary directory at: /tmp/tmp77b9xbfs
+2026-07-27 14:40:58,189 Closing browser.
+2026-07-27 14:40:58,209 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:58,209 shutil.rmtree worked.
+2026-07-27 14:40:58,210 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:58,210 shutil.rmtree worked.
+2026-07-27 14:40:58,210 Cancelling tasks.
+2026-07-27 14:40:58,210 Exiting Kaleido/Choreo
+2026-07-27 14:40:58,211 No static plots are saved due to an export problem:
+2026-07-27 14:40:58,211 It seems like you are running a slim version of your operating system and are missing some common dependencies. The following command should install the required dependencies on most systems:
+
+$ sudo apt update && sudo apt-get install libnss3 libatk-bridge2.0-0 libcups2 libxcomposite1 libxdamage1 libxfixes3 libxrandr2 libgbm1 libxkbcommon0 libpango-1.0-0 libcairo2 libasound2
+
+If you have already run the above command and are still seeing this error, or the above command fails, consult the Kaleido documentation for operating system to install chromium dependencies.
+
+For support, run the command `choreo_diagnose` and create an issue with its output.
+2026-07-27 14:40:58,211 Created LengthvsQual plot
+2026-07-27 14:40:58,211 Writing html report.
+2026-07-27 14:40:58,233 Finished!
+2026-07-27 14:40:58,293 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:58,293 shutil.rmtree worked.
+2026-07-27 14:40:58,293 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:58,294 shutil.rmtree worked.
+2026-07-27 14:40:58,294 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:58,294 shutil.rmtree worked.
+2026-07-27 14:40:58,294 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:58,294 shutil.rmtree worked.
+2026-07-27 14:40:58,294 TemporaryDirectory.cleanup() worked.
+2026-07-27 14:40:58,294 shutil.rmtree worked.

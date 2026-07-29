@@ -1,0 +1,4 @@
+#FILE	SEQUENCE	START	END	GENE	COVERAGE	COVERAGE_MAP	GAPS	%COVERAGE	%IDENTITY	DATABASE	ACCESSION
+results/assembly/unknown_isolate/assembly.fasta	Utg902	38853	39091	IncFII_1_pKP91	1-230/230	========/======	4/9	100.00	87.03	plasmidfinder	CP000966
+results/assembly/unknown_isolate/assembly.fasta	Utg902	108337	108896	IncFIB(K)_1_Kpn3	1-560/560	===============	0/0	100.00	100.00	plasmidfinder	JN233704
+results/assembly/unknown_isolate/assembly.fasta	Utg904	106011	106238	IncFII(Yp)_1_Yersenia	1-229/230	========/======	1/1	99.13	95.63	plasmidfinder	CP000670

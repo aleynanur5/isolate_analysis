@@ -1,0 +1,41 @@
+[raven::] loaded 1714 sequences 1.296729s
+[raven::Graph::Construct] minimized 0 - 1714 / 1714 4.764646s
+[raven::Graph::Construct] mapped sequences 7.827684s
+[raven::Graph::Construct] annotated piles 0.064886s
+[raven::Graph::Construct] removed contained sequences 0.004698s
+[raven::Graph::Construct] removed chimeric sequences 0.002693s
+[raven::Graph::Construct] reached checkpoint 0.013141s
+[raven::Graph::Construct] minimized 0 - 451 / 451 1.151258s
+[raven::Graph::Construct] mapped valid sequences 5.786348s
+[raven::Graph::Construct] updated overlaps 0.000150s
+[raven::Graph::Construct] removed false overlaps 0.054759s
+[raven::Graph::Construct] stored 902 nodes 0.142871s
+[raven::Graph::Construct] stored 3776 edges 0.000000s
+[raven::Graph::Construct] reached checkpoint 0.061285s
+[raven::Graph::Construct] 19.883508s
+[raven::Graph::Assemble] removed transitive edges 0.001898s
+[raven::Graph::Assemble] reached checkpoint 0.049654s
+[raven::Graph::Assemble] removed tips and bubbles 0.000270s
+[raven::Graph::Assemble] reached checkpoint 0.181847s
+[raven::Graph::Assemble] removed long edges 0.169523s
+[raven::Graph::Assemble] reached checkpoint 0.039487s
+[raven::Graph::Assemble] 0.501344s
+[racon::Polisher::Polish] minimized 0 - 11 / 11 0.292923s
+[racon::Polisher::Polish] mapped sequences 7.651973s
+[racon::Polisher::Polish] found 1713 overlaps 8.040360s
+[racon::Polisher::Polish] reverse complemented sequences 0.000061s
+[racon::Polisher::Polish] aligned 108 / 1713 overlaps [=>              ] 1.221450s[racon::Polisher::Polish] aligned 215 / 1713 overlaps [==>             ] 2.434178s[racon::Polisher::Polish] aligned 322 / 1713 overlaps [===>            ] 3.765770s[racon::Polisher::Polish] aligned 429 / 1713 overlaps [====>           ] 5.139376s[racon::Polisher::Polish] aligned 536 / 1713 overlaps [=====>          ] 6.239384s[racon::Polisher::Polish] aligned 643 / 1713 overlaps [======>         ] 7.665209s[racon::Polisher::Polish] aligned 750 / 1713 overlaps [=======>        ] 9.056104s[racon::Polisher::Polish] aligned 857 / 1713 overlaps [========>       ] 10.572710s[racon::Polisher::Polish] aligned 964 / 1713 overlaps [=========>      ] 11.865062s[racon::Polisher::Polish] aligned 1071 / 1713 overlaps [==========>     ] 13.214156s[racon::Polisher::Polish] aligned 1178 / 1713 overlaps [===========>    ] 14.500213s[racon::Polisher::Polish] aligned 1285 / 1713 overlaps [============>   ] 15.670203s[racon::Polisher::Polish] aligned 1392 / 1713 overlaps [=============>  ] 17.160610s[racon::Polisher::Polish] aligned 1499 / 1713 overlaps [==============> ] 18.653850s[racon::Polisher::Polish] aligned 1606 / 1713 overlaps [===============>] 20.323484s[racon::Polisher::Polish] aligned 1713 / 1713 overlaps [================] 21.187144s
+[racon::Polisher::Polish] prepared 11307 window placeholders 0.136014s
+[racon::Polisher::Polish] called consensus for 707 / 11307 windows [=>              ] 1.284916s[racon::Polisher::Polish] called consensus for 1414 / 11307 windows [==>             ] 2.452884s[racon::Polisher::Polish] called consensus for 2121 / 11307 windows [===>            ] 3.901875s[racon::Polisher::Polish] called consensus for 2827 / 11307 windows [====>           ] 5.287721s[racon::Polisher::Polish] called consensus for 3534 / 11307 windows [=====>          ] 6.333091s[racon::Polisher::Polish] called consensus for 4241 / 11307 windows [======>         ] 7.515563s[racon::Polisher::Polish] called consensus for 4947 / 11307 windows [=======>        ] 8.788216s[racon::Polisher::Polish] called consensus for 5654 / 11307 windows [========>       ] 9.980786s[racon::Polisher::Polish] called consensus for 6361 / 11307 windows [=========>      ] 10.920251s[racon::Polisher::Polish] called consensus for 7067 / 11307 windows [==========>     ] 11.992503s[racon::Polisher::Polish] called consensus for 7774 / 11307 windows [===========>    ] 13.295719s[racon::Polisher::Polish] called consensus for 8481 / 11307 windows [============>   ] 14.319630s[racon::Polisher::Polish] called consensus for 9187 / 11307 windows [=============>  ] 15.384233s[racon::Polisher::Polish] called consensus for 9894 / 11307 windows [==============> ] 16.295731s[racon::Polisher::Polish] called consensus for 10601 / 11307 windows [===============>] 17.185891s[racon::Polisher::Polish] called consensus for 11307 / 11307 windows [================] 17.875024s
+[racon::Polisher::Polish] 47.259743s
+[raven::Graph::Polish] reached checkpoint 0.005343s
+[racon::Polisher::Polish] minimized 0 - 11 / 11 0.279986s
+[racon::Polisher::Polish] mapped sequences 7.791524s
+[racon::Polisher::Polish] found 1713 overlaps 8.178348s
+[racon::Polisher::Polish] reverse complemented sequences 0.000026s
+[racon::Polisher::Polish] aligned 108 / 1713 overlaps [=>              ] 0.990418s[racon::Polisher::Polish] aligned 215 / 1713 overlaps [==>             ] 2.125553s[racon::Polisher::Polish] aligned 322 / 1713 overlaps [===>            ] 3.175733s[racon::Polisher::Polish] aligned 429 / 1713 overlaps [====>           ] 4.302311s[racon::Polisher::Polish] aligned 536 / 1713 overlaps [=====>          ] 5.457554s[racon::Polisher::Polish] aligned 643 / 1713 overlaps [======>         ] 6.534369s[racon::Polisher::Polish] aligned 750 / 1713 overlaps [=======>        ] 7.565562s[racon::Polisher::Polish] aligned 857 / 1713 overlaps [========>       ] 8.536209s[racon::Polisher::Polish] aligned 964 / 1713 overlaps [=========>      ] 9.476007s[racon::Polisher::Polish] aligned 1071 / 1713 overlaps [==========>     ] 10.655435s[racon::Polisher::Polish] aligned 1178 / 1713 overlaps [===========>    ] 11.902637s[racon::Polisher::Polish] aligned 1285 / 1713 overlaps [============>   ] 12.976389s[racon::Polisher::Polish] aligned 1392 / 1713 overlaps [=============>  ] 13.877365s[racon::Polisher::Polish] aligned 1499 / 1713 overlaps [==============> ] 15.179815s[racon::Polisher::Polish] aligned 1606 / 1713 overlaps [===============>] 16.303977s[racon::Polisher::Polish] aligned 1713 / 1713 overlaps [================] 17.267167s
+[racon::Polisher::Polish] prepared 11315 window placeholders 0.125854s
+[racon::Polisher::Polish] called consensus for 708 / 11315 windows [=>              ] 1.315679s[racon::Polisher::Polish] called consensus for 1415 / 11315 windows [==>             ] 2.459430s[racon::Polisher::Polish] called consensus for 2122 / 11315 windows [===>            ] 3.814967s[racon::Polisher::Polish] called consensus for 2829 / 11315 windows [====>           ] 5.134085s[racon::Polisher::Polish] called consensus for 3536 / 11315 windows [=====>          ] 5.983985s[racon::Polisher::Polish] called consensus for 4244 / 11315 windows [======>         ] 7.261950s[racon::Polisher::Polish] called consensus for 4951 / 11315 windows [=======>        ] 8.704426s[racon::Polisher::Polish] called consensus for 5658 / 11315 windows [========>       ] 9.827344s[racon::Polisher::Polish] called consensus for 6365 / 11315 windows [=========>      ] 10.781221s[racon::Polisher::Polish] called consensus for 7072 / 11315 windows [==========>     ] 11.810751s[racon::Polisher::Polish] called consensus for 7780 / 11315 windows [===========>    ] 12.848448s[racon::Polisher::Polish] called consensus for 8487 / 11315 windows [============>   ] 13.772561s[racon::Polisher::Polish] called consensus for 9194 / 11315 windows [=============>  ] 14.665846s[racon::Polisher::Polish] called consensus for 9901 / 11315 windows [==============> ] 15.518749s[racon::Polisher::Polish] called consensus for 10608 / 11315 windows [===============>] 16.306953s[racon::Polisher::Polish] called consensus for 11315 / 11315 windows [================] 16.780504s
+[racon::Polisher::Polish] 42.379705s
+[raven::Graph::Polish] reached checkpoint 0.004060s
+[raven::] 111.520253s
